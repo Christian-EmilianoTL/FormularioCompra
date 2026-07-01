@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENFANTS RICHES DEPRIMÉS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>ENFANTS RICHES DÉPRIMÉS</h1>
+        <p>Formulario de Compra Exclusiva</p>
+    </header>
+
+    <div class="contenedor">
+
+        <div class="formulario-container">
+
+            <h2>Registro de Cliente</h2>
+
+            <form id="formulario">
+
+                <div class="grupo">
+                    <label>Nombre Completo</label>
+                    <input type="text" id="nombre">
+                    <small class="error"></small>
+                </div>
+
+                <div class="grupo">
+                    <label>Correo Electrónico</label>
+                    <input type="text" id="correo">
+                    <small class="error"></small>
+                </div>
+
+                <div class="grupo">
+                    <label>Prenda de Interés</label>
+                    <select id="prenda">
+                        <option value="">Seleccione una opción</option>
+                        <option>Playera</option>
+                        <option>Sudadera</option>
+                        <option>Chaqueta</option>
+                        <option>Pantalón</option>
+                        <option>Accesorios</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+
+                <div class="grupo">
+                    <label>Género</label>
+
+                    <div class="radio-group">
+                        <input type="radio" name="genero" value="Hombre"> Hombre
+                        <input type="radio" name="genero" value="Mujer"> Mujer
+                    </div>
+
+                    <small class="error"></small>
+                </div>
+
+                <div class="grupo">
+                    <label>Comentarios</label>
+                    <textarea id="comentarios" rows="4"></textarea>
+                    <small class="error"></small>
+                </div>
+
+                <div class="grupo checkbox">
+                    <input type="checkbox" id="terminos">
+                    <label>Acepto términos y condiciones</label>
+                </div>
+                <small class="error" id="error-terminos"></small>
+
+                <button type="submit">
+                    Registrar Compra
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="tabla-container">
+
+            <h2>Registros</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Prenda</th>
+                        <th>Género</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaRegistros">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
